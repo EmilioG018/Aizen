@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/titleProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TU PROGRESO"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#004AAD"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Tarjeta principal -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/card_background"
+            android:elevation="6dp">
+
+            <!-- Nombre del reto -->
+            <TextView
+                android:id="@+id/retoNombre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre del reto"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:layout_marginBottom="6dp" />
+
+            <!-- Descripción -->
+            <TextView
+                android:id="@+id/retoDescripcion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Descripción del reto"
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Días restantes -->
+            <TextView
+                android:id="@+id/retoFaltan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Faltan X días"
+                android:textSize="16sp"
+                android:textColor="#004AAD"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Mensaje motivacional -->
+            <TextView
+                android:id="@+id/retoMensaje"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mensaje motivacional"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Porcentaje -->
+            <TextView
+                android:id="@+id/progressPercent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0%"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                android:textColor="#004AAD"
+                android:layout_gravity="center" />
+
+            <!-- Barra de progreso -->
+            <ProgressBar
+                android:id="@+id/progressBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="12dp"
+                android:progress="0"
+                android:max="100"
+                android:progressTint="#004AAD"
+                android:backgroundTint="#D9D9D9"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Lista de días -->
+            <TextView
+                android:id="@+id/daysList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Día 1: ❌"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:lineSpacingExtra="6dp" />
+        </LinearLayout>
+
+        <!-- Botón para marcar día -->
+        <TextView
+            android:id="@+id/btnMarcarDia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Marcar día completado"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Botón para reiniciar reto -->
+        <TextView
+            android:id="@+id/btnReiniciar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reiniciar reto"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

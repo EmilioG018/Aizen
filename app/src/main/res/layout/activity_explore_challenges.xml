@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SEXTA PARTE"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#004AAD"
+            android:gravity="center" />
+
+        <!-- Subtítulo -->
+        <TextView
+            android:id="@+id/subtitleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Elige un reto"
+            android:textSize="18sp"
+            android:textColor="#004AAD"
+            android:gravity="center"
+            android:layout_marginTop="12dp" />
+
+        <!-- Barra de búsqueda -->
+        <EditText
+            android:id="@+id/searchInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Busca un reto por palabra clave"
+            android:background="@drawable/input_box"
+            android:textColor="#000000"
+            android:textColorHint="#7A7A7A"
+            android:padding="12dp"
+            android:layout_marginTop="20dp" />
+
+        <!-- Grid de retos -->
+        <GridLayout
+            android:id="@+id/challengeGrid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:layout_marginTop="24dp"
+            android:alignmentMode="alignMargins"
+            android:rowOrderPreserved="false"
+            android:useDefaultMargins="true">
+
+            <!-- ✅ Botones con IDs agregados -->
+
+            <Button
+                android:id="@+id/btnLectura"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Hábito de lectura diaria"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btnMeditacion"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Meditación diaria"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btnEjercicio"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Ejercicio ligero"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btnGratitud"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Diario de gratitud"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btnAgua"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Beber agua suficiente"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btnPalabra"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Aprender una nueva palabra"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btnEstiramientos"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Rutina de estiramientos"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btnDigital"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Desconexión digital"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btnDibujo"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Practicar dibujo diario"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btnEscritura"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Desafío de escritura creativa"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+            <Button
+                android:id="@+id/btnInstrumento"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:text="Aprender a tocar un instrumento"
+                android:textColor="#004AAD"
+                android:background="@drawable/input_box"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp" />
+
+        </GridLayout>
+
+    </LinearLayout>
+</ScrollView>

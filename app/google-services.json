@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "216094596560",
+    "project_id": "aizen-55def",
+    "storage_bucket": "aizen-55def.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216094596560:android:c257148acb13eb1c9c6dd5",
+        "android_client_info": {
+          "package_name": "com.example.aizen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHTdngY9wXKNJGeqlPfRTwGcGeW6DL4l0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

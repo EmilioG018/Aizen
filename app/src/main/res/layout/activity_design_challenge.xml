@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="QUINTA PARTE"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#004AAD"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Nombre del reto -->
+        <TextView
+            android:id="@+id/nameLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre de tu reto:"
+            android:textSize="18sp"
+            android:textColor="#004AAD"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/titleText"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp" />
+
+        <EditText
+            android:id="@+id/nameInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="ejem: Mi hábito de lectura diaria"
+            android:background="@drawable/input_box"
+            android:textColor="#000000"
+            android:textColorHint="#7A7A7A"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/nameLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- Descripción -->
+        <TextView
+            android:id="@+id/descLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Descripción del reto:"
+            android:textSize="18sp"
+            android:textColor="#004AAD"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/nameInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp" />
+
+        <EditText
+            android:id="@+id/descInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="¿Por qué quieres lograrlo?"
+            android:background="@drawable/input_box"
+            android:textColor="#000000"
+            android:textColorHint="#7A7A7A"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/descLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- Etapas -->
+        <TextView
+            android:id="@+id/stagesLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Divide tu reto en etapas"
+            android:textSize="18sp"
+            android:textColor="#004AAD"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/descInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp" />
+
+        <EditText
+            android:id="@+id/stageInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Comenzar con 5 minutos diarios\nIncrementar a 15 minutos diarios"
+            android:background="@drawable/input_box"
+            android:textColor="#000000"
+            android:textColorHint="#7A7A7A"
+            android:textSize="16sp"
+            android:minLines="3"
+            android:padding="12dp"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/stagesLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- ✅ Botón Guardar Reto -->
+        <TextView
+            android:id="@+id/btnGuardarReto"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:gravity="center"
+            android:text="Guardar reto"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="#0A0A3F"
+            app:layout_constraintTop_toBottomOf="@id/stageInput"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="32dp"
+            android:layout_marginHorizontal="40dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
